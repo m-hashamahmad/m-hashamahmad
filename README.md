@@ -1,4 +1,6 @@
 ## Hi there 👋
+## Muhammad Hasham Ahmad 
+## Data Science & Machine Learning | Python, TensorFlow, Scikit-Learn, PyTorch, Streamlit | xGoogle DSC Lead @KFUEIT
 
 <!--
 **m-hashamahmad/m-hashamahmad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +16,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/52bb1a73-27ab-4f75-bce1-2209f1c1da50" />
+
+As a 𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝗰𝗲 𝗮𝗻𝗱 𝗠𝗮𝗰𝗵𝗶𝗻𝗲 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 Learner, I have honed my expertise in Python, TensorFlow, Streamlit, Scikit-Learn, and PyTorch. My background includes hands-on experience in predictive modeling, data analysis, and implementing machine learning algorithms to solve real-world problems.
